@@ -29,8 +29,8 @@
 
 
 ##python 文件操作
-*[参考1](http://blog.csdn.net/scelong/article/details/6971917)
-*[参考2](http://segmentfault.com/blog/caspar/1190000000414339)
+* [参考1](http://blog.csdn.net/scelong/article/details/6971917)
+* [参考2](http://segmentfault.com/blog/caspar/1190000000414339)
 
 ##python 线程池
 
