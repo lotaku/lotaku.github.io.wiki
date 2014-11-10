@@ -3,30 +3,30 @@
 ##Package Tip: Use flake8 for checking code quality
 
 ##[python  unicode tutorial](http://farmdev.com/talks/unicode/)
-###[python  unicode tutorial](http://farmdev.com/talks/unicode/)
-####[python  unicode tutorial](http://farmdev.com/talks/unicode/)
-#####[python  unicode tutorial](http://farmdev.com/talks/unicode/)
-3, django query operators
-exact
-iexact
-contains
-icontainsingt
-gte
-lt
-lte
-startswith
-istartswith
-endswith
-iendswith
-range
-year
-month
-day
-week_day
-isnull
-search
-regex
-iregex
+##django query operators
+
+
+    exact
+    iexact
+    contains
+    icontainsingt
+    gte
+    lt
+    lte
+    startswith
+    istartswith
+    endswith
+    iendswith
+    range
+    year
+    month
+    day
+    week_day
+    isnull
+    search
+    regex
+    iregex
+
 
 4,python 文件操作
 http://blog.csdn.net/scelong/article/details/6971917
