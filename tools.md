@@ -64,41 +64,45 @@
 * [参考2](http://wpengineer.com/2484/xml-rpc-enabled-by-default-in-wordpress-3-5/)
 
 
-17， 在VPS 安装GUI 桌面程序，(ubuntu）
-===一下是xfce4==ubuntu的类似，看参考2===
-sudo apt-get update
-sudo apt-get install xfce4 -y
-sudo apt-get install tightvncserver
-vncserver #配置
-vncserver -kill :1 #
-sudo apt-get install nano
-nano ~/.vnc/xstartup
-startxfce4&
+##[在VPS 安装GUI 桌面程序，(ubuntu）]
 
-sudo apt-get install firefox
-参考：http://techdigy.com/2013/06/03/install-a-desktop-environment-on-your-linux-vps-xfce4-ubuntu-11-10/
-参考2：https://my.vps6.net/knowledgebase/59/How-to-Install-VNC-wor-Ubuntu-Desktop-on-VPS.html
-参考3（ubuntu）:http://crm.vpscheap.net/knowledgebase.php?action=displayarticle&id=28
 
-18,开启多个RDP
-参考：http://itbbs.pconline.com.cn/network/15380473.html
-参考2：http://blogs.technet.com/b/ptsblog/archive/2012/03/30/integrating-remote-desktop-services-with-sharepoint-server-2010.aspx
+    ===一下是xfce4==ubuntu的类似，看参考2===
+    sudo apt-get update
+    sudo apt-get install xfce4 -y
+    sudo apt-get install tightvncserver
+    vncserver #配置
+    vncserver -kill :1 #
+    sudo apt-get install nano
+    nano ~/.vnc/xstartup
+    startxfce4&
 
-19,redis 安装，使用
-参考：http://blog.fens.me/linux-redis-install/
+    sudo apt-get install firefox
 
-20, python 编码 解码 问题
-参考：http://blog.csdn.net/a657941877/article/details/9063883
 
-21, 前端 框架 工具推荐
-http://www.sitepoint.com/top-10-front-end-development-frameworks/
-http://stylebootstrap.info/#body
-http://www.layoutit.com/build#
-http://bootsnipp.com
-http://bootswatch.com
-http://getfuelux.com    （这个是推荐学习）
-http://bootswatchr.com
-https://github.com/addyosmani/backbone-fundamentals  !!!
+* [参考1](http://techdigy.com/2013/06/03/install-a-desktop-environment-on-your-linux-vps-xfce4-ubuntu-11-10/)
+* [参考2](https://my.vps6.net/knowledgebase/59/How-to-Install-VNC-wor-Ubuntu-Desktop-on-VPS.html)
+* [参考3](http://crm.vpscheap.net/knowledgebase.php?action=displayarticle&id=28)(ubuntu)
+
+##开启多个RDP
+* [参考1](http://itbbs.pconline.com.cn/network/15380473.html)
+* [参考2](http://blogs.technet.com/b/ptsblog/archive/2012/03/30/integrating-remote-desktop-services-with-sharepoint-server-2010.aspx)
+
+##redis 安装，使用
+* [参考](http://blog.fens.me/linux-redis-install/)
+
+##[python 编码 解码 问题]
+* [参考](http://blog.csdn.net/a657941877/article/details/9063883)
+
+##[前端 框架 工具推荐]
+* [参考](http://www.sitepoint.com/top-10-front-end-development-frameworks/)
+* [参考](http://stylebootstrap.info/#body)
+* [参考](http://www.layoutit.com/build#)
+* [参考](http://bootsnipp.com)
+* [参考](http://bootswatch.com)
+* [参考](http://getfuelux.com)（这个是推荐学习）
+* [参考](http://bootswatchr.com)
+* [参考](https://github.com/addyosmani/backbone-fundamentals)(重点)
 
 AngularJS  CRUD（增加Create、查询Retrieve、更新Update、删除Delete）
 
