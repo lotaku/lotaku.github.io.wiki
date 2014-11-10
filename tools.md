@@ -28,16 +28,17 @@
     iregex
 
 
-4,python 文件操作
-http://blog.csdn.net/scelong/article/details/6971917
-http://segmentfault.com/blog/caspar/1190000000414339
-5,python 线程池
+##python 文件操作
+*[参考1](http://blog.csdn.net/scelong/article/details/6971917)
+*[参考2](http://segmentfault.com/blog/caspar/1190000000414339)
+
+##python 线程池
 
 
 6, python学习——大文件分割与合并
 
 http://www.cnblogs.com/shenghl/p/3946656.html
- 
+
 7 python 压缩/解压  ZipFile
 
 http://blog.csdn.net/jgood/article/details/4351911
