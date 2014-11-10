@@ -35,41 +35,34 @@
 ##python 线程池
 
 
-6, python学习——大文件分割与合并
+##[python学习——大文件分割与合并](http://www.cnblogs.com/shenghl/p/3946656.html)
 
-http://www.cnblogs.com/shenghl/p/3946656.html
+##python 压缩/解压  ZipFile
+* [参考1](http://blog.csdn.net/jgood/article/details/4351911)
+* [参考2](http://www.cnblogs.com/qq78292959/archive/2013/03/27/2985310.html)打包，不压缩，需要参数）
 
-7 python 压缩/解压  ZipFile
 
-http://blog.csdn.net/jgood/article/details/4351911
 
-http://www.cnblogs.com/qq78292959/archive/2013/03/27/2985310.html （打包，不压缩，需要参数）
 
-8,采集百度地图
-http://www.oschina.net/code/snippet_90475_9224 
+##[采集百度地图](http://www.oschina.net/code/snippet_90475_9224)
 
-9， python 模块学习 
-http://pymotw.com
+##[python 模块学习](http://pymotw.com)
 
-10，python zlib 分块：
-http://blog.csdn.net/jgood/article/details/4608546
- 
-11,爬虫经验总结：
-http://blog.csdn.net/pzlsun/article/details/24997645
-12 python windows rar
-http://www.cnblogs.com/VincentHome/archive/2013/04/24/3041351.html
-13,vps 一键安装LNMP，配置wordpress
-http://www.howsci.com/vps-and-wordpress.html
-wget -c http://soft.vpser.net/lnmp/lnmp1.1-full.tar.gz && tar zxvf lnmp1.0-full.tar.gz && cd lnmp1.0-full && ./ubuntu.sh
+##[python zlib 分块](http://blog.csdn.net/jgood/article/details/4608546)
 
-14,python 并行化
-http://segmentfault.com/blog/caspar/1190000000414339
+##[爬虫经验总结](http://blog.csdn.net/pzlsun/article/details/24997645)
+##[python 在windows调用 rar](http://www.cnblogs.com/VincentHome/archive/2013/04/24/3041351.html)
+##[vps 一键安装LNMP，配置wordpress](http://www.howsci.com/vps-and-wordpress.html)
 
-15 ，wordpress 开启远程 xmlrcp插件 
-https://gist.github.com/Latz/3800468
-http://wpengineer.com/2484/xml-rpc-enabled-by-default-in-wordpress-3-5/
+    wget -c http://soft.vpser.net/lnmp/lnmp1.1-full.tar.gz && tar zxvf lnmp1.0-full.tar.gz && cd lnmp1.0-full && ./ubuntu.sh
 
-16,ubuntu 配置并安装wordpress
+
+##[python 并行化](http://segmentfault.com/blog/caspar/1190000000414339)
+
+##wordpress 开启远程 xmlrcp插件
+* [参考1](https://gist.github.com/Latz/3800468)
+* [参考2](http://wpengineer.com/2484/xml-rpc-enabled-by-default-in-wordpress-3-5/)
+
 
 17， 在VPS 安装GUI 桌面程序，(ubuntu）
 ===一下是xfce4==ubuntu的类似，看参考2===
