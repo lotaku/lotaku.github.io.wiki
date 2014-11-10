@@ -1,4 +1,6 @@
-#Package Tip: Use flake8 for checking code quality
+
+
+
 
 #[python  unicode tutorial](http://farmdev.com/talks/unicode/)
 3, django query operators
