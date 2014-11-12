@@ -1,9 +1,9 @@
 #工具收藏
 
-##Package Tip: Use flake8 for checking code quality
+###Package Tip: Use flake8 for checking code quality
 
-##[python  unicode tutorial](http://farmdev.com/talks/unicode/)
-##django query operators
+###[python  unicode tutorial](http://farmdev.com/talks/unicode/)
+###django query operators
 
 
     exact
@@ -28,43 +28,43 @@
     iregex
 
 
-##python 文件操作
+###python 文件操作
 * [参考1](http://blog.csdn.net/scelong/article/details/6971917)
 * [参考2](http://segmentfault.com/blog/caspar/1190000000414339)
 
-##python 线程池
+###python 线程池
 
 
-##[python学习——大文件分割与合并](http://www.cnblogs.com/shenghl/p/3946656.html)
+###[python学习——大文件分割与合并](http://www.cnblogs.com/shenghl/p/3946656.html)
 
-##python 压缩/解压  ZipFile
+###python 压缩/解压  ZipFile
 * [参考1](http://blog.csdn.net/jgood/article/details/4351911)
 * [参考2](http://www.cnblogs.com/qq78292959/archive/2013/03/27/2985310.html)打包，不压缩，需要参数）
 
 
 
 
-##[采集百度地图](http://www.oschina.net/code/snippet_90475_9224)
+###[采集百度地图](http://www.oschina.net/code/snippet_90475_9224)
 
-##[python 模块学习](http://pymotw.com)
+###[python 模块学习](http://pymotw.com)
 
-##[python zlib 分块](http://blog.csdn.net/jgood/article/details/4608546)
+###[python zlib 分块](http://blog.csdn.net/jgood/article/details/4608546)
 
-##[爬虫经验总结](http://blog.csdn.net/pzlsun/article/details/24997645)
-##[python 在windows调用 rar](http://www.cnblogs.com/VincentHome/archive/2013/04/24/3041351.html)
-##[vps 一键安装LNMP，配置wordpress](http://www.howsci.com/vps-and-wordpress.html)
+###[爬虫经验总结](http://blog.csdn.net/pzlsun/article/details/24997645)
+###[python 在windows调用 rar](http://www.cnblogs.com/VincentHome/archive/2013/04/24/3041351.html)
+###[vps 一键安装LNMP，配置wordpress](http://www.howsci.com/vps-and-wordpress.html)
 
     wget -c http://soft.vpser.net/lnmp/lnmp1.1-full.tar.gz && tar zxvf lnmp1.0-full.tar.gz && cd lnmp1.0-full && ./ubuntu.sh
 
 
-##[python 并行化](http://segmentfault.com/blog/caspar/1190000000414339)
+###[python 并行化](http://segmentfault.com/blog/caspar/1190000000414339)
 
-##wordpress 开启远程 xmlrcp插件
+###wordpress 开启远程 xmlrcp插件
 * [参考1](https://gist.github.com/Latz/3800468)
 * [参考2](http://wpengineer.com/2484/xml-rpc-enabled-by-default-in-wordpress-3-5/)
 
 
-##[在VPS 安装GUI 桌面程序，(ubuntu）]
+###[在VPS 安装GUI 桌面程序，(ubuntu）]
 
 
     ===一下是xfce4==ubuntu的类似，看参考2===
@@ -84,17 +84,17 @@
 * [参考2](https://my.vps6.net/knowledgebase/59/How-to-Install-VNC-wor-Ubuntu-Desktop-on-VPS.html)
 * [参考3](http://crm.vpscheap.net/knowledgebase.php?action=displayarticle&id=28)(ubuntu)
 
-##开启多个RDP
+###开启多个RDP
 * [参考1](http://itbbs.pconline.com.cn/network/15380473.html)
 * [参考2](http://blogs.technet.com/b/ptsblog/archive/2012/03/30/integrating-remote-desktop-services-with-sharepoint-server-2010.aspx)
 
-##redis 安装，使用
+###redis 安装，使用
 * [参考](http://blog.fens.me/linux-redis-install/)
 
-##[python 编码 解码 问题]
+###[python 编码 解码 问题]
 * [参考](http://blog.csdn.net/a657941877/article/details/9063883)
 
-##[前端 框架 工具推荐]
+###[前端 框架 工具推荐]
 * [参考](http://www.sitepoint.com/top-10-front-end-development-frameworks/)
 * [参考](http://stylebootstrap.info/#body)
 * [参考](http://www.layoutit.com/build#)
@@ -103,6 +103,8 @@
 * [参考](http://getfuelux.com)（这个是推荐学习）
 * [参考](http://bootswatchr.com)
 * [参考](https://github.com/addyosmani/backbone-fundamentals)(重点)
+
+###压力测试和评测工具`Siege`
 
 AngularJS  CRUD（增加Create、查询Retrieve、更新Update、删除Delete）
 
