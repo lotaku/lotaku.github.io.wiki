@@ -110,94 +110,101 @@
 
 ###Repo for 'Learning JavaScript Design Patterns'
 
-* [https://github.com/addyosmani/critical]
-* [http://gruntjs.com/]
-* [https://github.com/addyosmani/grunt-uncss]
+* https://github.com/addyosmani/critical
+* http://gruntjs.com/
+* https://github.com/addyosmani/grunt-uncss
 
-Yeoman 介绍安装。。
-http://yeomanjs.org/
-http://www.cnblogs.com/cocowool/archive/2013/03/09/2952003.html
-22,     backbone 教程
-http://www.ibm.com/developerworks/cn/web/wa-backbonejs/
+###Yeoman 介绍安装
 
-23,grunt 
-http://tgideas.qq.com/webplat/info/news_version3/804/808/811/m579/201307/216460.shtml
+* http://yeomanjs.org/
+* http://www.cnblogs.com/cocowool/archive/2013/03/09/2952003.html
 
-24,AngularJS 学习资源    
-http://www.zouyesheng.com/angular.html#toc1
+###backbone 教程
+* http://www.ibm.com/developerworks/cn/web/wa-backbonejs/
 
-https://github.com/jmcunningham/AngularJS-Learning#books
+###grunt
+* http://tgideas.qq.com/webplat/info/news_version3/804/808/811/m579/201307/216460.shtml
 
-25,图书 http://www.ebookee.net/
+###AngularJS 学习资源
+* http://www.zouyesheng.com/angular.html#toc1
+* https://github.com/jmcunningham/AngularJS-Learning#books
 
-<form novalidate>
+###图书
+* http://www.ebookee.net/
 
-26,前端资源
-图标：http://glyphicons.com/
+###前端资源
+* 图标：http://glyphicons.com/
 
-27,数据库 持久化：sqlalchemy
-my.oschina.net/1123581321/blog/179333
+###数据库 持久化：sqlalchemy
+* http://my.oschina.net/1123581321/blog/179333
 
-28,sqlalchemy中文问题解决方案                
+###sqlalchemy中文问题解决方案
+* http://firefish.blog.51cto.com/298258/112794
 
-http://firefish.blog.51cto.com/298258/112794
-29 ，SQLAlchemy属性 
-nullable=False 不能为空
-primary_key=True 主键
-ForeignKey('province.id',ondelete='CASCADE',onupdate='CASCADE') 外键;同步更新
-unique 不重复写入
-Integer 整数
-String (size) 有最大长度的字符串
-Text 长 unicode 文本
-DateTime 表示为 datetime 对象 的时间和日期
-Float 存储浮点值
-Boolean 存储布尔值
-PickleType 存储一个持久化 Python 对象
-LargeBinary 存储任意大的二进制数据
-参考：
-http://blog.csdn.net/qq435792305/article/details/8664671
-30, python 时间
-
-http://www.cnblogs.com/qq78292959/archive/2013/03/22/2975786.html
-
-31, 调用外部命令 
-from subprocess import call
-
-import pip
-from subprocess import call
-for dist in pip.get_installed_distributions():
-    call("pip install --upgrade " + dist.project_name, shell=True)
-参考：http://stackoverflow.com/questions/2720014/upgrading-all-packages-with-pip
-
-32,python 时间操作 
-import pytz
-33,python 正则，网络爬虫
-http://www.cnblogs.com/huxi/archive/2010/07/04/1771073.html （正则）
+###SQLAlchemy属性
 
 
-34,scrapy 文档
-文档1：http://scrapyd.readthedocs.org/en/latest
-文档2：http://doc.scrapy.org/en
-各种教程;https://github.com/scrapy/scrapy/wiki
-教程之一：http://bgrva.github.io/blog/2014/03/04/scrapy-after-tutorials-part-1/
+    nullable=False 不能为空
+    primary_key=True 主键
+    ForeignKey('province.id',ondelete='CASCADE',onupdate='CASCADE') 外键;同步更新
+    unique 不重复写入
+    Integer 整数
+    String (size) 有最大长度的字符串
+    Text 长 unicode 文本
+    DateTime 表示为 datetime 对象 的时间和日期
+    Float 存储浮点值
+    Boolean 存储布尔值
+    PickleType 存储一个持久化 Python 对象
+    LargeBinary 存储任意大的二进制数据
 
-35 supervisor 在同个服务器上，避免冲突，每个网站配置 独立的 supervisor socket
-#/home/lotaku/workspace/owl/supervisord.conf
-[unix_http_server]
-file = /home/loe/owl/supervisor.sock
+* 参考：http://blog.csdn.net/qq435792305/article/details/8664671
 
-36, 
-动态生成(前端JS后继运算加载)的页面
-phantomjs（非浏览器 JS执行）
-webkit (一种浏览器内核）
-Casperjs （phantomjs的更高级易用的封装，做自动化测试web应用）
-spynner（python的一个库，实现完整的浏览器功能，包括javascript交互，渲染，AJAX等，做爬虫的好帮手）    https://github.com/makinacorpus/spynner
-splinter，打开浏览器，自动操作。
-jeanphix/Ghost.py ：比spynner更好？https://github.com/jeanphix/Ghost.py
-jpython的JS爬虫框架（HtmlUnit) http://blog.databigbang.com/web-scraping-ajax-and-javascript-sites/ 
-selenium 模拟浏览器的真实操作，文档详细，功能强大，可以配合 pyvirtualdisplay（隐藏浏览器窗口）实现任何浏览器的操作。可以抓取动态网页。
+###python 时间
+* http://www.cnblogs.com/qq78292959/archive/2013/03/22/2975786.html
 
-        
+###调用外部命令
+
+
+    import pip
+    from subprocess import call
+    for dist in pip.get_installed_distributions():
+        call("pip install --upgrade " + dist.project_name, shell=True)
+
+
+* 参考：http://stackoverflow.com/questions/2720014/upgrading-all-packages-with-pip
+
+###python 时间操作
+`import pytz`
+
+###python 正则，网络爬虫
+* http://www.cnblogs.com/huxi/archive/2010/07/04/1771073.html （正则）
+
+###scrapy 文档
+* 文档1：http://scrapyd.readthedocs.org/en/latest
+* 文档2：http://doc.scrapy.org/en
+* 各种教程;https://github.com/scrapy/scrapy/wiki
+* 教程之一：http://bgrva.github.io/blog/2014/03/04/scrapy-after-tutorials-part-1/
+
+###supervisor 在同个服务器上，避免冲突，每个网站配置 独立的 supervisor socket
+
+
+    #/home/lotaku/workspace/owl/supervisord.conf
+    [unix_http_server]
+    file = /home/loe/owl/supervisor.sock
+
+
+###web自动化测试，网页爬虫，JS自动执行、渲染
+
+* 动态生成(前端JS后继运算加载)的页面
+* phantomjs（非浏览器 JS执行）
+* webkit (一种浏览器内核）
+* Casperjs （phantomjs的更高级易用的封装，做自动化测试web应用）
+* spynner（python的一个库，实现完整的浏览器功能，包括javascript交互，渲染，AJAX等，做爬虫的好帮手）
+*     https://github.com/makinacorpus/spynner
+* splinter，打开浏览器，自动操作。
+* jeanphix/Ghost.py ：比spynner更好？https://github.com/jeanphix/Ghost.py
+* jpython的JS爬虫框架（HtmlUnit) http://blog.databigbang.com/web-scraping-ajax-and-javascript-sites/ 
+* selenium 模拟浏览器的真实操作，文档详细，功能强大，可以配合 pyvirtualdisplay（隐藏浏览器窗口）实现任何浏览器的操作。可以抓取动态网页。
 
 注：性能更好的是，分析javascript的动作，在后端自己处理
 
