@@ -106,12 +106,13 @@
 
 ###压力测试和评测工具`Siege`
 
-AngularJS  CRUD（增加Create、查询Retrieve、更新Update、删除Delete）
+###AngularJS  CRUD（增加Create、查询Retrieve、更新Update、删除Delete）
 
-Repo for 'Learning JavaScript Design Patterns'  :    
-addyosmani/critical
-http://gruntjs.com/
-addyosmani/grunt-uncss
+###Repo for 'Learning JavaScript Design Patterns'
+
+* [https://github.com/addyosmani/critical]
+* [http://gruntjs.com/]
+* [https://github.com/addyosmani/grunt-uncss]
 
 Yeoman 介绍安装。。
 http://yeomanjs.org/
