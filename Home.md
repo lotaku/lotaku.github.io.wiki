@@ -1,4 +1,6 @@
-#工具收藏
+#wiki索引
+
+##工具收藏
 
 ###Package Tip: Use flake8 for checking code quality
 
@@ -208,61 +210,70 @@
 
 注：性能更好的是，分析javascript的动作，在后端自己处理
 
-37,phantomjs安装
-ubuntu系统（非最新版本）：sudo apt-get install PhantomJS
-安装最新版的教程：http://codecuriosity.com/blog/2013/01/30/install-phantomjs-on-ubuntu/
+###phantomjs安装
+* ubuntu系统（非最新版本）：sudo apt-get install PhantomJS
+* 安装最新版的教程：http://codecuriosity.com/blog/2013/01/30/install-phantomjs-on-ubuntu/
 
-38,数据库 排查死锁
-mysql> show engine innodb status\G
+###数据库 排查死锁
+`mysql> show engine innodb status\G`
 
-39，casperjs 和python 结合
-https://www.youtube.com/watch?v=DeUg3N7dkng&list=PLei96ZX_m9sVFBCU6PTyinHrT-4Sh0VWI
+###casperjs 和python 结合
+* https://www.youtube.com/watch?v=DeUg3N7dkng&list=PLei96ZX_m9sVFBCU6PTyinHrT-4Sh0VWI
 
-40,selenium do not show browser
-参考：
-41,selenium :Check if any alert exists using selenium with python
-http://stackoverflow.com/questions/19003003/check-if-any-alert-exists-using-selenium-with-python
+###selenium do not show browser
 
-42，python Selenium 浏览器扩展
-Python Using Adblock with Selenium and Firefox Webdriver
-参考：http://stackoverflow.com/questions/20832159/python-using-adblock-with-selenium-and-firefox-webdriver
+###selenium :Check if any alert exists using selenium with python
+* http://stackoverflow.com/questions/19003003/check-if-any-alert-exists-using-selenium-with-python
 
-43 python-spynner-installation-in-ubuntu
-参考：
-http://www.guguncube.com/2733/python-spynner-installation-in-ubuntu
-44linux（64位）安装rar，并解压被压缩成多个rar的文件 
-http://blog.csdn.net/qhwang0427/article/details/9699431
+###python Selenium 浏览器扩展
+* Python Using Adblock with Selenium and Firefox Webdriver
+* http://stackoverflow.com/questions/20832159/python-using-adblock-with-selenium-and-firefox-webdriver
 
-linux下分卷压缩，合并解压的3种方法
-http://blog.51yip.com/linux/988.html
-总结：
-解压命令： unrar x test.part01.rar
-压缩命令： rar a  -m0 -v1m file_name
+###python-spynner-installation-in-ubuntu
+* http://www.guguncube.com/2733/python-spynner-installation-in-ubuntu
 
-44,python 多线程
-http://segmentfault.com/blog/caspar/1190000000414339
-简言之，IO 密集型任务选择multiprocessing.dummy，CPU 密集型任务选择multiprocessing 
-45,python ftp 多线程 上传 （必须 每个线程都登录一次。。）参考链接成功解决我的问题。
-http://stackoverflow.com/questions/2549829/using-ftplib-for-multithread-uploads
+###linux（64位）安装rar，并解压被压缩成多个rar的文件
+* http://blog.csdn.net/qhwang0427/article/details/9699431
 
-45,python 学习指南
-http://docs.python-guide.org/en/latest/intro/learning/
-46,python GUI 界面 开发
-http://hutaow.com/blog/2013/12/16/using-pyqt-as-graphical-interface-for-python/
-48,将 Python 脚本转换为可执行程序 
+###linux下分卷压缩，合并解压的3种方法
 
-http://hutaow.com/blog/2013/12/24/convert-python-script-to-executable-program/
-49,SQLAlchemy Polymorphic Relationship with Concrete Inheritance 类继承，抽象类
-stackoverflow.com/questions/9223630/sqlalchemy-polymorphic-relationship-with-concrete-inheritance
-http://stackoverflow.com/questions/9606551/sqlalchemy-avoiding-multiple-inheritance-and-having-abstract-base-class (推荐）
+    解压命令： unrar x test.part01.rar
+    压缩命令： rar a  -m0 -v1m file_name
 
-50,python logging
-http://outofmemory.cn/code-snippet/450/python-rizhi-logging-module-usage-summary
+* http://blog.51yip.com/linux/988.html
 
-51gollum
-http://www.yangzhiping.com/tech/gollum.html
+###python 多线程
+简言之，IO 密集型任务选择multiprocessing.dummy，CPU 密集型任务选择multiprocessing
+* http://segmentfault.com/blog/caspar/1190000000414339
+
+###python ftp 多线程 上传 （必须每个线程都登录一次）参考链接成功解决我的问题。
+* http://stackoverflow.com/questions/2549829/using-ftplib-for-multithread-uploads
+
+###python 学习指南
+* http://docs.python-guide.org/en/latest/intro/learning/
+
+###python GUI 界面 开发
+* http://hutaow.com/blog/2013/12/16/using-pyqt-as-graphical-interface-for-python/
+
+###将 Python 脚本转换为可执行程序
+* http://hutaow.com/blog/2013/12/24/convert-python-script-to-executable-program/
+
+###SQLAlchemy Polymorphic Relationship with Concrete Inheritance 类继承，抽象类
+* http://stackoverflow.com/questions/9223630/sqlalchemy-polymorphic-relationship-with-concrete-inheritance
+* (推荐）http://stackoverflow.com/questions/9606551/sqlalchemy-avoiding-multiple-inheritance-and-having-abstract-base-class 
+
+###python logging
+* http://outofmemory.cn/code-snippet/450/python-rizhi-logging-module-usage-summary
+
+###搭建个人wiki gollum
+* http://www.yangzhiping.com/tech/gollum.html
+
+###图片下载
+* http://stackoverflow.com/questions/13137817/how-to-download-image-using-requests
 
 
+###百度云自动上传下载（github源码）
+* http://www.freehao123.com/baiduyun-linux-vps/
 
 
 
