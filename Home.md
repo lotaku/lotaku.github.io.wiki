@@ -275,5 +275,5 @@
 ###百度云自动上传下载（github源码）
 * http://www.freehao123.com/baiduyun-linux-vps/
 
-
-
+###pip 重装包 命令
+`pip install -I pillow`
