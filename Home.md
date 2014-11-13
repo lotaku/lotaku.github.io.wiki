@@ -1,2 +1,268 @@
-#wiki 首页
-@todo 建立主要索引
+#工具收藏
+
+###Package Tip: Use flake8 for checking code quality
+
+###[python  unicode tutorial](http://farmdev.com/talks/unicode/)
+###django query operators
+
+
+    exact
+    iexact
+    contains
+    icontainsingt
+    gte
+    lt
+    lte
+    startswith
+    istartswith
+    endswith
+    iendswith
+    range
+    year
+    month
+    day
+    week_day
+    isnull
+    search
+    regex
+    iregex
+
+
+###python 文件操作
+* [参考1](http://blog.csdn.net/scelong/article/details/6971917)
+* [参考2](http://segmentfault.com/blog/caspar/1190000000414339)
+
+###python 线程池
+
+
+###[python学习——大文件分割与合并](http://www.cnblogs.com/shenghl/p/3946656.html)
+
+###python 压缩/解压  ZipFile
+* [参考1](http://blog.csdn.net/jgood/article/details/4351911)
+* [参考2](http://www.cnblogs.com/qq78292959/archive/2013/03/27/2985310.html)打包，不压缩，需要参数）
+
+
+
+
+###[采集百度地图](http://www.oschina.net/code/snippet_90475_9224)
+
+###[python 模块学习](http://pymotw.com)
+
+###[python zlib 分块](http://blog.csdn.net/jgood/article/details/4608546)
+
+###[爬虫经验总结](http://blog.csdn.net/pzlsun/article/details/24997645)
+###[python 在windows调用 rar](http://www.cnblogs.com/VincentHome/archive/2013/04/24/3041351.html)
+###[vps 一键安装LNMP，配置wordpress](http://www.howsci.com/vps-and-wordpress.html)
+
+    wget -c http://soft.vpser.net/lnmp/lnmp1.1-full.tar.gz && tar zxvf lnmp1.0-full.tar.gz && cd lnmp1.0-full && ./ubuntu.sh
+
+
+###[python 并行化](http://segmentfault.com/blog/caspar/1190000000414339)
+
+###wordpress 开启远程 xmlrcp插件
+* [参考1](https://gist.github.com/Latz/3800468)
+* [参考2](http://wpengineer.com/2484/xml-rpc-enabled-by-default-in-wordpress-3-5/)
+
+
+###[在VPS 安装GUI 桌面程序，(ubuntu）]
+
+
+    ===一下是xfce4==ubuntu的类似，看参考2===
+    sudo apt-get update
+    sudo apt-get install xfce4 -y
+    sudo apt-get install tightvncserver
+    vncserver #配置
+    vncserver -kill :1 #
+    sudo apt-get install nano
+    nano ~/.vnc/xstartup
+    startxfce4&
+
+    sudo apt-get install firefox
+
+
+* [参考1](http://techdigy.com/2013/06/03/install-a-desktop-environment-on-your-linux-vps-xfce4-ubuntu-11-10/)
+* [参考2](https://my.vps6.net/knowledgebase/59/How-to-Install-VNC-wor-Ubuntu-Desktop-on-VPS.html)
+* [参考3](http://crm.vpscheap.net/knowledgebase.php?action=displayarticle&id=28)(ubuntu)
+
+###开启多个RDP
+* [参考1](http://itbbs.pconline.com.cn/network/15380473.html)
+* [参考2](http://blogs.technet.com/b/ptsblog/archive/2012/03/30/integrating-remote-desktop-services-with-sharepoint-server-2010.aspx)
+
+###redis 安装，使用
+* [参考](http://blog.fens.me/linux-redis-install/)
+
+###[python 编码 解码 问题]
+* [参考](http://blog.csdn.net/a657941877/article/details/9063883)
+
+###[前端 框架 工具推荐]
+* [参考](http://www.sitepoint.com/top-10-front-end-development-frameworks/)
+* [参考](http://stylebootstrap.info/#body)
+* [参考](http://www.layoutit.com/build#)
+* [参考](http://bootsnipp.com)
+* [参考](http://bootswatch.com)
+* [参考](http://getfuelux.com)（这个是推荐学习）
+* [参考](http://bootswatchr.com)
+* [参考](https://github.com/addyosmani/backbone-fundamentals)(重点)
+
+###压力测试和评测工具`Siege`
+
+###AngularJS  CRUD（增加Create、查询Retrieve、更新Update、删除Delete）
+
+###Repo for 'Learning JavaScript Design Patterns'
+
+* https://github.com/addyosmani/critical
+* http://gruntjs.com/
+* https://github.com/addyosmani/grunt-uncss
+
+###Yeoman 介绍安装
+
+* http://yeomanjs.org/
+* http://www.cnblogs.com/cocowool/archive/2013/03/09/2952003.html
+
+###backbone 教程
+* http://www.ibm.com/developerworks/cn/web/wa-backbonejs/
+
+###grunt
+* http://tgideas.qq.com/webplat/info/news_version3/804/808/811/m579/201307/216460.shtml
+
+###AngularJS 学习资源
+* http://www.zouyesheng.com/angular.html#toc1
+* https://github.com/jmcunningham/AngularJS-Learning#books
+
+###图书
+* http://www.ebookee.net/
+
+###前端资源
+* 图标：http://glyphicons.com/
+
+###数据库 持久化：sqlalchemy
+* http://my.oschina.net/1123581321/blog/179333
+
+###sqlalchemy中文问题解决方案
+* http://firefish.blog.51cto.com/298258/112794
+
+###SQLAlchemy属性
+
+
+    nullable=False 不能为空
+    primary_key=True 主键
+    ForeignKey('province.id',ondelete='CASCADE',onupdate='CASCADE') 外键;同步更新
+    unique 不重复写入
+    Integer 整数
+    String (size) 有最大长度的字符串
+    Text 长 unicode 文本
+    DateTime 表示为 datetime 对象 的时间和日期
+    Float 存储浮点值
+    Boolean 存储布尔值
+    PickleType 存储一个持久化 Python 对象
+    LargeBinary 存储任意大的二进制数据
+
+* 参考：http://blog.csdn.net/qq435792305/article/details/8664671
+
+###python 时间
+* http://www.cnblogs.com/qq78292959/archive/2013/03/22/2975786.html
+
+###调用外部命令
+
+
+    import pip
+    from subprocess import call
+    for dist in pip.get_installed_distributions():
+        call("pip install --upgrade " + dist.project_name, shell=True)
+
+
+* 参考：http://stackoverflow.com/questions/2720014/upgrading-all-packages-with-pip
+
+###python 时间操作
+`import pytz`
+
+###python 正则，网络爬虫
+* http://www.cnblogs.com/huxi/archive/2010/07/04/1771073.html （正则）
+
+###scrapy 文档
+* 文档1：http://scrapyd.readthedocs.org/en/latest
+* 文档2：http://doc.scrapy.org/en
+* 各种教程;https://github.com/scrapy/scrapy/wiki
+* 教程之一：http://bgrva.github.io/blog/2014/03/04/scrapy-after-tutorials-part-1/
+
+###supervisor 在同个服务器上，避免冲突，每个网站配置 独立的 supervisor socket
+
+
+    #/home/lotaku/workspace/owl/supervisord.conf
+    [unix_http_server]
+    file = /home/loe/owl/supervisor.sock
+
+
+###web自动化测试，网页爬虫，JS自动执行、渲染
+
+* 动态生成(前端JS后继运算加载)的页面
+* phantomjs（非浏览器 JS执行）
+* webkit (一种浏览器内核）
+* Casperjs （phantomjs的更高级易用的封装，做自动化测试web应用）
+* spynner（python的一个库，实现完整的浏览器功能，包括javascript交互，渲染，AJAX等，做爬虫的好帮手）
+*     https://github.com/makinacorpus/spynner
+* splinter，打开浏览器，自动操作。
+* jeanphix/Ghost.py ：比spynner更好？https://github.com/jeanphix/Ghost.py
+* jpython的JS爬虫框架（HtmlUnit) http://blog.databigbang.com/web-scraping-ajax-and-javascript-sites/ 
+* selenium 模拟浏览器的真实操作，文档详细，功能强大，可以配合 pyvirtualdisplay（隐藏浏览器窗口）实现任何浏览器的操作。可以抓取动态网页。
+
+注：性能更好的是，分析javascript的动作，在后端自己处理
+
+37,phantomjs安装
+ubuntu系统（非最新版本）：sudo apt-get install PhantomJS
+安装最新版的教程：http://codecuriosity.com/blog/2013/01/30/install-phantomjs-on-ubuntu/
+
+38,数据库 排查死锁
+mysql> show engine innodb status\G
+
+39，casperjs 和python 结合
+https://www.youtube.com/watch?v=DeUg3N7dkng&list=PLei96ZX_m9sVFBCU6PTyinHrT-4Sh0VWI
+
+40,selenium do not show browser
+参考：
+41,selenium :Check if any alert exists using selenium with python
+http://stackoverflow.com/questions/19003003/check-if-any-alert-exists-using-selenium-with-python
+
+42，python Selenium 浏览器扩展
+Python Using Adblock with Selenium and Firefox Webdriver
+参考：http://stackoverflow.com/questions/20832159/python-using-adblock-with-selenium-and-firefox-webdriver
+
+43 python-spynner-installation-in-ubuntu
+参考：
+http://www.guguncube.com/2733/python-spynner-installation-in-ubuntu
+44linux（64位）安装rar，并解压被压缩成多个rar的文件 
+http://blog.csdn.net/qhwang0427/article/details/9699431
+
+linux下分卷压缩，合并解压的3种方法
+http://blog.51yip.com/linux/988.html
+总结：
+解压命令： unrar x test.part01.rar
+压缩命令： rar a  -m0 -v1m file_name
+
+44,python 多线程
+http://segmentfault.com/blog/caspar/1190000000414339
+简言之，IO 密集型任务选择multiprocessing.dummy，CPU 密集型任务选择multiprocessing 
+45,python ftp 多线程 上传 （必须 每个线程都登录一次。。）参考链接成功解决我的问题。
+http://stackoverflow.com/questions/2549829/using-ftplib-for-multithread-uploads
+
+45,python 学习指南
+http://docs.python-guide.org/en/latest/intro/learning/
+46,python GUI 界面 开发
+http://hutaow.com/blog/2013/12/16/using-pyqt-as-graphical-interface-for-python/
+48,将 Python 脚本转换为可执行程序 
+
+http://hutaow.com/blog/2013/12/24/convert-python-script-to-executable-program/
+49,SQLAlchemy Polymorphic Relationship with Concrete Inheritance 类继承，抽象类
+stackoverflow.com/questions/9223630/sqlalchemy-polymorphic-relationship-with-concrete-inheritance
+http://stackoverflow.com/questions/9606551/sqlalchemy-avoiding-multiple-inheritance-and-having-abstract-base-class (推荐）
+
+50,python logging
+http://outofmemory.cn/code-snippet/450/python-rizhi-logging-module-usage-summary
+
+51gollum
+http://www.yangzhiping.com/tech/gollum.html
+
+
+
+
+
