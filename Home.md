@@ -255,6 +255,9 @@
 ###python GUI 界面 开发
 * http://hutaow.com/blog/2013/12/16/using-pyqt-as-graphical-interface-for-python/
 
+### PyQt
+* [信号](http://www.linuxzen.com/pyqt4-xin-hao-he-cao-xiang-jie.html)
+
 ###将 Python 脚本转换为可执行程序
 * http://hutaow.com/blog/2013/12/24/convert-python-script-to-executable-program/
 
