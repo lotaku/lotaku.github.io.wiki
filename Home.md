@@ -280,3 +280,22 @@
 
 ###pip 重装包 命令
 `pip install -I pillow`
+
+###将 Python 脚本转换为可执行程序
+
+安装 cx-freeze
+`sudo apt-get install cx-freeze`
+
+* [参考](http://hutaow.com/blog/2013/12/24/convert-python-script-to-executable-program/)
+* [参考2](https://answers.launchpad.net/ubuntu/+source/cx-freeze/+question/240057)
+
+### 解决cx_Freeze的import error 问题 import error: no module named atexit
+
+main.py中加入“`import atexit`”就解决了
+
+* [参考](http://lerry.me/post/2012/01/27/deal-with-import-error-of-cx_freeze)
+
+
+
+
+
