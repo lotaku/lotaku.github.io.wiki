@@ -6,7 +6,7 @@
     #在里面找到#prepend domain-name-servers 127.0.0.1;，去掉注释符号“#”
     ```
 3. sudo gedit /etc/resolv.conf
-    ```
+    ```conf
     #在里面添加一行： nameserver 127.0.0.1。并且可以添加两个其他的DNS服务器
     nameserver 8.8.8.8
     nameserver 8.8.4.4
