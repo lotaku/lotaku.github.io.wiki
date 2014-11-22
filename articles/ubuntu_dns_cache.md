@@ -2,7 +2,7 @@
 
 1. sudo apt-get install dnsmasq
 2. sudo gedit /etc/dhcp/dhclient.conf
-    ```
+    ```conf
     #在里面找到#prepend domain-name-servers 127.0.0.1;，去掉注释符号“#”
     ```
 3. sudo gedit /etc/resolv.conf
