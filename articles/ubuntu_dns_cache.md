@@ -1,4 +1,4 @@
-###[开启Ubuntu的DNS本地缓存，提高解析速度](articles/ubuntu_dns_cache)
+###开启Ubuntu的DNS本地缓存，提高解析速度
 ####操作步骤：
 
 1. sudo apt-get install dnsmasq
