@@ -3,12 +3,14 @@
 
 1. 查看源，并删除
 
-`gem sources --remove http://rubygems.org/`
-`gem sources -l`
+```
+gem sources --remove http://rubygems.org/
+gem sources -l
+```
 
 2. 添加淘宝gem源
 
-```
+```conf
 gem sources -a https://ruby.taobao.org/
 ```
 
