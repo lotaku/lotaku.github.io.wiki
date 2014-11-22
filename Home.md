@@ -295,7 +295,9 @@ main.py中加入“`import atexit`”就解决了
 
 * [参考](http://lerry.me/post/2012/01/27/deal-with-import-error-of-cx_freeze)
 
+###[开启Ubuntu的DNS本地缓存，提高解析速度](/ubuntu_dns_cache.md)
 
+* [参考](http://www.lirui.name/post/204.html)
 
 
 
