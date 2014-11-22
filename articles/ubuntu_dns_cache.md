@@ -1,6 +1,8 @@
-操作步骤：
+###操作步骤：
+
 1. sudo apt-get install dnsmasq
 2. sudo gedit /etc/dhcp/dhclient.conf
+
 >在里面找到#prepend domain-name-servers 127.0.0.1;，去掉注释符号“#”。如下图：
 
 3. sudo gedit /etc/resolv.conf
@@ -11,3 +13,7 @@
     Comodo DNS 156.154.70.22 和 156.154.71.22
 
 4. sudo /etc/init.d/dnsmasq restart
+
+
+* [参考](http://www.lirui.name/post/204.html)
+

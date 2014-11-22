@@ -297,7 +297,6 @@ main.py中加入“`import atexit`”就解决了
 
 ###[开启Ubuntu的DNS本地缓存，提高解析速度](articles/ubuntu_dns_cache)
 
-* [参考](http://www.lirui.name/post/204.html)
 
 
 
