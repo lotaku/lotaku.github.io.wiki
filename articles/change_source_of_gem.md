@@ -3,7 +3,7 @@
 
 1. 查看源，并删除
 
-```
+```python
 gem sources --remove http://rubygems.org/
 gem sources -l
 ```
