@@ -300,5 +300,7 @@ main.py中加入“`import atexit`”就解决了
 
 ###[修改gem的安装源](articles/change_source_of_gem)
 
-
+###Sqlalchemy: secondary relationship update 
+遇到错误：Duplicate entry
+* [参考](http://stackoverflow.com/questions/12787452/sqlalchemy-secondary-relationship-update/20834991#20834991)
 
