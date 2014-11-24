@@ -304,3 +304,13 @@ main.py中加入“`import atexit`”就解决了
 遇到错误：Duplicate entry
 * [参考](http://stackoverflow.com/questions/12787452/sqlalchemy-secondary-relationship-update/20834991#20834991)
 
+###Multi-threaded use of SQLAlchemy 多线程 安全
+* [参考](http://stackoverflow.com/questions/6297404/multi-threaded-use-of-sqlalchemy)
+* [参考2](http://stackoverflow.com/questions/12787452/sqlalchemy-secondary-relationship-update/20834991#20834991)
+* [参考3](https://bitbucket.org/zzzeek/sqlalchemy/wiki/UsageRecipes/UniqueObject)
+
+###Python线程同步机制: Locks, RLocks, Semaphores, Conditions, Events和Queues
+* [参考](http://yoyzhou.github.io/blog/2013/02/28/python-threads-synchronization-locks/)
+
+
+
