@@ -312,5 +312,9 @@ main.py中加入“`import atexit`”就解决了
 ###Python线程同步机制: Locks, RLocks, Semaphores, Conditions, Events和Queues
 * [参考](http://yoyzhou.github.io/blog/2013/02/28/python-threads-synchronization-locks/)
 
+###django 时间 保存 不准确
+* 中间件 ，信号
 
+###一行 Python 实现并行化 -- 日常多线程操作的新思路
+* [参考](http://segmentfault.com/blog/caspar/1190000000414339)
 
