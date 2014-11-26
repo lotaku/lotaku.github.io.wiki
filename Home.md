@@ -318,3 +318,29 @@ main.py中加入“`import atexit`”就解决了
 ###一行 Python 实现并行化 -- 日常多线程操作的新思路
 * [参考](http://segmentfault.com/blog/caspar/1190000000414339)
 
+###Django/Python - Check a date is in current week
+* 待深入学习的优秀库:https://github.com/crsmithdev/arrow
+* [参考](http://stackoverflow.com/questions/9159173/django-python-check-a-date-is-in-current-week)
+
+###Index and Slice a Generator in Python
+
+```python
+import itertools
+class Indexable(object):
+    def __init__(self,it):
+        self.it = iter(it)
+    def __iter__(self):
+        for elt in self.it:
+            yield elt
+    def __getitem__(self,index):
+        try:
+            return next(itertools.islice(self.it,index,index+1))
+        except TypeError:
+            return list(itertools.islice(self.it,index.start,index.stop,index.step))
+```
+* http://stackoverflow.com/questions/2322642/index-and-slice-a-generator-in-python
+
+
+
+
+
