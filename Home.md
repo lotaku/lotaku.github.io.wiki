@@ -319,7 +319,7 @@ main.py中加入“`import atexit`”就解决了
 * [参考](http://segmentfault.com/blog/caspar/1190000000414339)
 
 ###Django/Python - Check a date is in current week
-####[判断时间是在本周还是上周](articles/check_date_range.md)
+####[判断时间是在本周还是上周](articles/check_date_range)
 * 待深入学习的优秀库:https://github.com/crsmithdev/arrow
 * [参考](http://stackoverflow.com/questions/9159173/django-python-check-a-date-is-in-current-week)
 
