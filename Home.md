@@ -341,6 +341,27 @@ class Indexable(object):
 ```
 * http://stackoverflow.com/questions/2322642/index-and-slice-a-generator-in-python
 
+###SQLAlchemy 数据库迁移 ,使用  alembic
+```python
+#进入项目根目录，初始化
+alembic init alembic
+#修改数据库链接配置（项目目录下的alembic.ini)
+sqlalchemy.url = driver://user:pass@localhost/dbname
+#创建迁移版本
+alembic revision -m "say anything..."
+#编辑该迁移版本文件，在alembic/version/ 目录下
+def upgrade():
+    op.add_column('old_download_links', sa.Column('file_size_unit', sa.String(20)))
+    op.add_column('new_download_links', sa.Column('file_size_unit', sa.String(20)))
+
+def downgrade():
+    op.drop_column('old_download_links', 'file_size_unit')
+    op.drop_column('new_download_links', 'file_size_unit')
+#执行迁移命令
+alembic upgrade head
+#更详细的操作看参考文档
+```
+* [参考](alembic.readthedocs.org/en/latest/)
 
 
 
