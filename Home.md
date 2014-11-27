@@ -311,7 +311,8 @@ main.py中加入“`import atexit`”就解决了
 
 ###Python线程同步机制: Locks, RLocks, Semaphores, Conditions, Events和Queues
 * [参考](http://yoyzhou.github.io/blog/2013/02/28/python-threads-synchronization-locks/)
-
+* [Python模块学习: threading 多线程控制和处理](http://blog.csdn.net/jgood/article/details/4305604)
+* [Python模块学习: thread 多线程处理](http://blog.csdn.net/JGood/article/details/4299476)
 ###django 时间 保存 不准确
 * 中间件 ，信号
 

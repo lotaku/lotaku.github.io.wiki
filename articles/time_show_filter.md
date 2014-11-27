@@ -142,14 +142,6 @@ def humanize_datetime(context, value):
                 return _("Last Saturday")
             elif value.strftime("%A") == 'Sunday':
                 return _("Last Sunday")
-        # elif delta.seconds > MOMENT:
-        #     return str(delta.seconds/60) + _(" minutes ago")    # 29 minutes ago
-        # elif delta.seconds >= 7200:
-        #     return str(delta.seconds / 3600 ) + _(" hours ago") # 3 hours ago
-        # elif delta.seconds >= 3600:
-        #     return _("1 hour ago")                              # 1 hour ago
-        # else:
-        #     return _("a moment ago")                            # a moment ago
         return djangodate(value)
     else:
         return str(value)
