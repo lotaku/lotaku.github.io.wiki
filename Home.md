@@ -362,7 +362,7 @@ def downgrade():
 alembic upgrade head
 #更详细的操作看参考文档
 ```
-* [参考](alembic.readthedocs.org/en/latest/)
+* [参考](http://alembic.readthedocs.org/en/latest/)
 
 ###上传文件大小限制，常用表示
 ```
