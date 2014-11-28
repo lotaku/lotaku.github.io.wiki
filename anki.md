@@ -1,26 +1,24 @@
 ---
-
-`BASE_PATH = os.path.dirname(os.path.abspath(__file__))`
-
----
-
-`int('554A',16)`
-
----
-
+```python
+BASE_PATH = os.path.dirname(os.path.abspath(__file__))
 ```
+---
+```python
+int('554A',16)
+```
+---
+```python
 find . -name "*.pyc" -exec rm -rf {} \;
 #or
 find . -name '*.pyc' -delete
 ```
-
 ---
-```
+```python
 #django form表单的 content字段的 错误信息text显示方法
 {{ form.content.errors.as_text() }}
 ```
 ---
-```
+```python
 #django 表单 验证：限制上传文件的类型和大小
 def clean_content(self):
     content = self.cleaned_data['content']
@@ -37,4 +35,4 @@ def clean_content(self):
         raise ValidationError(_('File type is not supported'))
     return content
 ```
-
+---
