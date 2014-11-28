@@ -15,6 +15,26 @@ find . -name '*.pyc' -delete
 ```
 
 ---
-
-
+```
+#django form表单的 content字段的 错误信息text显示方法
+{{ form.content.errors.as_text() }}
+```
+---
+```
+#django 表单 验证：限制上传文件的类型和大小
+def clean_content(self):
+    content = self.cleaned_data['content']
+    content_type = content.content_type.split('/')[0].lower()
+    if len(content.name.split('.')) == 1:
+        raise ValidationError(_('File type is not supported'))
+    if content_type in UPLOAD_FILE_TYPES:
+        if content._size > UPLOAD_FILE_MAX_SIZE:
+            Msg = _('Please keep filesize under ')
+            Msg += str(filesizeformat(UPLOAD_FILE_MAX_SIZE)) +'.'
+            Msg += _('Current filesize ') + str(filesizeformat(content._size)) + '.'
+            raise ValidationError(Msg)
+    else:
+        raise ValidationError(_('File type is not supported'))
+    return content
+```
 
