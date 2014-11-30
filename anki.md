@@ -36,3 +36,10 @@ def clean_content(self):
     return content
 ```
 ---
+```python
+#humanize 可以将文件大小，时间，浮点数，大整数直接转成友好的阅读格式
+```
+---
+```python
+any(odl_inst.file_name == url_inst.file_name for url_inst in DOWNLOADING_LIST)
+```

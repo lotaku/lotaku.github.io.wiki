@@ -233,6 +233,9 @@
 * http://www.guguncube.com/2733/python-spynner-installation-in-ubuntu
 
 ###linux（64位）安装rar，并解压被压缩成多个rar的文件
+unrar 也是一样，可以先下载包，直接安装
+* 安装命令`sudo dpkg -i packege_name.deb`
+* 下载deb包 http://packages.ubuntu.com/trusty/amd64/rar/download
 * http://blog.csdn.net/qhwang0427/article/details/9699431
 
 ###linux下分卷压缩，合并解压的3种方法
@@ -365,7 +368,7 @@ alembic upgrade head
 * [参考](http://alembic.readthedocs.org/en/latest/)
 
 ###上传文件大小限制，常用表示
-```
+```python
 # 2.5MB - 2621440
 # 5MB - 5242880
 # 10MB - 10485760
@@ -376,4 +379,7 @@ alembic upgrade head
 # 500MB - 429916160
 ```
 
+###python 执行外部 shell 命令
+* [subprocess with timeout](http://stackoverflow.com/questions/1191374/subprocess-with-timeout)
+* [Running shell command from python and capturing the output](http://stackoverflow.com/questions/4760215/running-shell-command-from-python-and-capturing-the-output)
 
