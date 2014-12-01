@@ -239,10 +239,19 @@ unrar 也是一样，可以先下载包，直接安装
 * http://blog.csdn.net/qhwang0427/article/details/9699431
 
 ###linux下分卷压缩，合并解压的3种方法
+```python
+#解压命令
+unrar x test.part01.rar
+#压缩命令
+rar a  -m0 -v1m file_name
 
-    解压命令： unrar x test.part01.rar
-    压缩命令： rar a  -m0 -v1m file_name
+rar a -r -rr10 -s /media/data/homes-backup.rar @/path/to/home-list
+-ep = Files are added to an archive without including the path information. Could result in multiple files existing in the archive with same name.
+-ep1 = Do not store the path entered at the command line in archive. Exclude base folder from names.
+-ep2 = Expand paths to full. Store full file paths (except drive letter and leading backslash) when archiving.
 
+```
+* https://wiki.archlinux.org/index.php/RAR#RAR
 * http://blog.51yip.com/linux/988.html
 
 ###python 多线程
@@ -382,4 +391,6 @@ alembic upgrade head
 ###python 执行外部 shell 命令
 * [subprocess with timeout](http://stackoverflow.com/questions/1191374/subprocess-with-timeout)
 * [Running shell command from python and capturing the output](http://stackoverflow.com/questions/4760215/running-shell-command-from-python-and-capturing-the-output)
+
+###[django python 图片 截图](articles/image_jcrop.md)
 

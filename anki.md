@@ -43,3 +43,8 @@ def clean_content(self):
 ```python
 any(odl_inst.file_name == url_inst.file_name for url_inst in DOWNLOADING_LIST)
 ```
+---
+```python
+django.utils.encoding.smart_unicode
+django.utils.encoding.smart_str
+```
