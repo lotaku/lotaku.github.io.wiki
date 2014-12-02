@@ -392,6 +392,6 @@ alembic upgrade head
 * [subprocess with timeout](http://stackoverflow.com/questions/1191374/subprocess-with-timeout)
 * [Running shell command from python and capturing the output](http://stackoverflow.com/questions/4760215/running-shell-command-from-python-and-capturing-the-output)
 
-###[django python 图片 截图](articles/image_jcrop.md)
+###[django python 图片 截图](articles/image_jcrop)
 
-###[遍历所有文件夹，子文件夹，文件名，可以返回文件的绝对路径](articles/traverse_directory.md)
+###[遍历所有文件夹，子文件夹，文件名，可以返回文件的绝对路径](articles/traverse_directory)
