@@ -397,3 +397,9 @@ alembic upgrade head
 ###[遍历所有文件夹，子文件夹，文件名，可以返回文件的绝对路径](articles/traverse_directory)
 ### 前端 CSS UI
 * http://designmodo.github.io/Flat-UI/
+
+###youtube-dl 
+下载youtube视频，还有少量其他网站支持。python写的命令行工具
+git上面7000多赞
+
+* https://github.com/rg3/youtube-dl/
