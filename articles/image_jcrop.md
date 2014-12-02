@@ -1,5 +1,5 @@
 ### django python 图片 截图
-```
+```python
 # -*- coding: utf-8 -*-
 import time
 from cStringIO import StringIO
