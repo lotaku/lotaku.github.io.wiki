@@ -1,6 +1,9 @@
 #wiki索引
 
 ##工具收藏
+###有意思的/尝试中的/感兴趣的事情
+* 20分钟冥想
+* 早起->做最重要的但不紧急（平时没有做的）事情
 
 ###Package Tip: Use flake8 for checking code quality
 
@@ -403,3 +406,19 @@ alembic upgrade head
 git上面7000多赞
 
 * https://github.com/rg3/youtube-dl/
+
+###pip 错误 
+```python
+#错误信息
+ImportError: cannot import name IncompleteRead
+#解决方法
+sudo apt-get remove python-pip
+wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+sudo python get-pip.py
+
+```
+
+* [参考](https://bugs.launchpad.net/ubuntu/+source/python-pip/+bug/1306991)
+
+
+
