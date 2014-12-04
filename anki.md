@@ -48,3 +48,16 @@ any(odl_inst.file_name == url_inst.file_name for url_inst in DOWNLOADING_LIST)
 django.utils.encoding.smart_unicode
 django.utils.encoding.smart_str
 ```
+---
+```python
+#python 字符串格式化
+'{name},{age}'.format(age=18,name='kzc')
+```
+---
+```python
+#django 返回json数据
+#data 是一个字典
+def render_json(data):
+    return HttpResponse(json.dumps(data, ensure_ascii=False))
+```
+---
