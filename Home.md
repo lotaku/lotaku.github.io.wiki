@@ -1,9 +1,6 @@
 #wiki索引
 
 ##工具收藏
-###有意思的/尝试中的/感兴趣的事情
-* 20分钟冥想
-* 早起->做最重要的但不紧急（平时没有做的）事情
 
 ###Package Tip: Use flake8 for checking code quality
 
