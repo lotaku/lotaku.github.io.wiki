@@ -424,3 +424,10 @@ db = create_engine('mysql://root@localhost/test_database', poolclass=NullPool)
 ```
 * [参考](http://stackoverflow.com/questions/8645250/how-to-close-sqlalchemy-connection-in-mysql)
 
+###How do I get "date.strftime" in the language set by "/i18n/setlang/"
+```python
+from django.utils.dateformat import format
+format(value, format_string)
+```
+* [参考](https://groups.google.com/forum/#!topic/django-users/tLeNAbbMDnM)
+
