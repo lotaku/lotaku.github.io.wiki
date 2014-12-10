@@ -418,11 +418,22 @@ sudo python get-pip.py
 * [参考](https://bugs.launchpad.net/ubuntu/+source/python-pip/+bug/1306991)
 
 ###sqlalchemy "Too many connections"
+
 ```python
+#方法1，修改engine参数
 from sqlalchemy.pool import NullPool
 db = create_engine('mysql://root@localhost/test_database', poolclass=NullPool)
+#修改mysql的最大链接数，看参考2
+#查看最大连接数的值。
+#mysqladmin -uusername -ppassword variables |find "max_con"
+
+mysql -uusername -ppassword
+set GLOBAL max_connections=300
+
 ```
 * [参考](http://stackoverflow.com/questions/8645250/how-to-close-sqlalchemy-connection-in-mysql)
+* [参考2](http://www.cnblogs.com/lan0725/archive/2008/09/03/1873945.html)
+
 
 ###How do I get "date.strftime" in the language set by "/i18n/setlang/"
 ```python
