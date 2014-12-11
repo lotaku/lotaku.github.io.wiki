@@ -460,3 +460,12 @@ def move_files_to_dir(self,files_list=[], to='fmaszx',):
         raise e
 ```
 * [参考](http://stackoverflow.com/questions/22974772/querystring-array-parameters-in-python-using-requests)
+
+###内容管理系统
+* plone
+
+###php web frameworks
+* laravel
+
+###python itertools的使用
+* [参考](http://blog.csdn.net/xiaocaiju/article/details/6968123)
