@@ -442,3 +442,21 @@ format(value, format_string)
 ```
 * [参考](https://groups.google.com/forum/#!topic/django-users/tLeNAbbMDnM)
 
+###python requests post array
+```python
+def move_files_to_dir(self,files_list=[], to='fmaszx',):
+    #done 文件夹 ：fmaszx
+    #delete 文件夹：hwsukj
+    data = {
+        'to':to,#ftp 文件ID 197173
+        'auth[]':[ file_id for file_id in files_list],
+        }
+
+    url = 'http://xxxx.net/api/file/move'
+    try:
+        r = self.r_session.post(url=url,data=data, allow_redirects=True)
+        print r.text
+    except Exception as e:
+        raise e
+```
+* [参考](http://stackoverflow.com/questions/22974772/querystring-array-parameters-in-python-using-requests)
