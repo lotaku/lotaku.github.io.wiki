@@ -476,3 +476,7 @@ def move_files_to_dir(self,files_list=[], to='fmaszx',):
 ###ubuntu 64 位 deb flash 插件 官方下载
 * [下载页面](https://launchpad.net/ubuntu/+source/adobe-flashplugin/11.2.202.425-0precise1/+build/6631480)
 
+### Installing PyQuery  : 'gcc' failed with exit status
+```shell
+sudo apt-get install libxml2-dev libxslt1-dev python-dev
+```
