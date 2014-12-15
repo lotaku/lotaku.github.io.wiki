@@ -469,3 +469,10 @@ def move_files_to_dir(self,files_list=[], to='fmaszx',):
 
 ###python itertools的使用
 * [参考](http://blog.csdn.net/xiaocaiju/article/details/6968123)
+
+###为什么选择ember js 和angular js 比较，以及学习资料
+* [参考](http://www.iteye.com/news/28275)
+
+###ubuntu 64 位 deb flash 插件 官方下载
+* [下载页面](https://launchpad.net/ubuntu/+source/adobe-flashplugin/11.2.202.425-0precise1/+build/6631480)
+
