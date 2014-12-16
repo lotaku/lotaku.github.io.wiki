@@ -498,5 +498,39 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
     mysql>FLUSH PRIVILEGES;
     mysql>exit
 
+#??> No module named MySQLdb
+#--> pip install mysql-python
+
+#??> EnvironmentError: mysql_config not found
+#--> sudo apt-get install libmysqld-dev
+
 
 ```
+### wordpress 问题集
+```shell
+#??> 用户名 密码 正确 连接数据库 失败
+#--> host 换成127.0.0.1 或 localhost
+
+```
+
+###SQLAlchemy 问题集
+```shell
+#??> sqlalchemy.exc.OperationalError: (OperationalError) (2002, "Can't connect to local MySQL server through socket '/tmp/mysql.sock' (2)") None None
+#--> DB_ENGINE = create_engine("mysql://username:password@localhost/dbname?charset=utf8&unix_socket=/run/mysqld/mysqld.sock", pool_size=300, max_overflow=1000,echo=True)
+
+
+```
+
+### linux 问题集
+```shell
+#??> 根据 程序名 kill 程序
+#--> kill $(ps aux | grep '[p]ython csp_build.py' | awk '{print $2}')
+#@@> [参考](http://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex)
+
+#??> 显示文件的大小 human size
+#--> ls -lh
+
+```
+
+
+
