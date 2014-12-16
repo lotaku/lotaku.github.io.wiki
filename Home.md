@@ -480,3 +480,7 @@ def move_files_to_dir(self,files_list=[], to='fmaszx',):
 ```shell
 sudo apt-get install libxml2-dev libxslt1-dev python-dev
 ```
+
+###ugettext and ugettext_lazy functions not recognized by makemessages in Python Django
+* [参考](http://stackoverflow.com/questions/16509160/ugettext-and-ugettext-lazy-functions-not-recognized-by-makemessages-in-python-dj)
+
