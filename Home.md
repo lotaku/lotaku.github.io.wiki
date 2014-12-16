@@ -484,3 +484,19 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
 ###ugettext and ugettext_lazy functions not recognized by makemessages in Python Django
 * [参考](http://stackoverflow.com/questions/16509160/ugettext-and-ugettext-lazy-functions-not-recognized-by-makemessages-in-python-dj)
 
+###Mysql 问题集
+```shell
+#??> Lost connection to MySQL server at 'reading initial communication packet', system error: 0
+#--> edited the my.cnf (found at /etc/mysql/my.cnf) removing the line bind-address=127.0.0.1
+
+#??> is not allowed to connect to this MySQL server
+#-->
+    mysql -u root -p
+    Enter password: <enter password>
+    mysql>use dataentry
+    mysql>GRANT ALL ON *.* to root@'123.123.123.123' IDENTIFIED BY 'put-your-password';
+    mysql>FLUSH PRIVILEGES;
+    mysql>exit
+
+
+```
