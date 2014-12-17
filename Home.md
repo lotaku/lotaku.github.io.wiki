@@ -484,6 +484,7 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
 ###ugettext and ugettext_lazy functions not recognized by makemessages in Python Django
 * [参考](http://stackoverflow.com/questions/16509160/ugettext-and-ugettext-lazy-functions-not-recognized-by-makemessages-in-python-dj)
 
+
 ###Mysql 问题集
 ```shell
 #??> Lost connection to MySQL server at 'reading initial communication packet', system error: 0
@@ -533,4 +534,33 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
 ```
 
 
+###Django signal
+```python
+import django.dispatch
+delete_done = django.dispatch.Signal(providing_args=['obj'])
 
+Model signals
+
+        pre_init
+        post_init
+        pre_save
+        post_save
+        pre_delete
+        post_delete
+        class_prepared
+
+Management signals
+
+        post_syncdb
+
+Request/response signals
+
+        request_started
+        request_finished
+        got_request_exception
+
+Test signals
+
+        template_rendered
+
+```
