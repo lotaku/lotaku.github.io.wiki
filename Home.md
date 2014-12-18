@@ -537,8 +537,33 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
 ###Django signal
 ```python
 import django.dispatch
+# 注册一个signal
 delete_done = django.dispatch.Signal(providing_args=['obj'])
 
+# 接受到singal后，调用该方法
+def update_module_settings(sender, request, **kwargs):
+    "Set language for the current user"
+    lang = getattr(settings, 'LANGUAGES_DEFAULT', 'zh-cn')
+    if request.user.username:
+        try:
+            user = request.user.get_profile()
+            conf = UserSetting.objects.filter(user=user, name = 'language')[0]
+            lang = conf.value
+        except IndexError:
+            pass
+        except AttributeError:
+            pass
+    translation.activate(lang)
+    request.session['django_language'] = lang
+#将signal和需要调用的方法绑定
+signals.set_user_module_settings.connect(update_module_settings ,sender=User)
+
+#发送signal，与该signal绑定的方法会执行
+signals.set_user_module_settings.send(sender=User,request=request)
+
+```
+```shell
+# Django 自带的 针对 models 的 signal
 Model signals
 
         pre_init
@@ -564,3 +589,30 @@ Test signals
         template_rendered
 
 ```
+
+### 正则表达式
+```shell
+#匹配所有中文，数字，英文字母，下划线，长度范围在0～30
+reg = r'^[a-zA-Z0-9_\u4e00-\u9fa5]{0,30}$'
+
+
+```
+
+### Django 表单字段校验 form field validat
+```python
+# 在forms.CharField 定义校验器
+from django.core.validators import RegexValidator
+
+my_default_errors = {
+    'required': _('This field is required'),
+    'invalid': _('Max length not more than 30'),
+}
+name_regex = [RegexValidator(ur'^[a-zA-Z0-9_\u4e00-\u9fa5]{0,30}$', _('Max length not more than 30'))]
+name = forms.CharField(validators=name_regex, max_length=256, error_messages=my_default_errors,
+                        widget=forms.TextInput(attrs={'size':'50'}))
+
+#~ end
+
+
+```
+
