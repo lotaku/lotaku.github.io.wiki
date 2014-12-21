@@ -235,8 +235,10 @@
 ###linux（64位）安装rar，并解压被压缩成多个rar的文件
 unrar 也是一样，可以先下载包，直接安装
 * 安装命令`sudo dpkg -i packege_name.deb`
-* 下载deb包 http://packages.ubuntu.com/trusty/amd64/rar/download
-* http://blog.csdn.net/qhwang0427/article/details/9699431
+* [64位 ubuntu rar deb包下载地址](http://mirrors.kernel.org/ubuntu/pool/multiverse/r/rar/rar_4.2.0-1_amd64.deb)
+* [64位 ubuntu unrar deb包下载地址](http://mirrors.kernel.org/ubuntu/pool/multiverse/u/unrar-nonfree/unrar_5.0.10-1_amd64.deb)
+
+* [参考](http://blog.csdn.net/qhwang0427/article/details/9699431)
 
 ###linux下分卷压缩，合并解压的3种方法
 ```python
