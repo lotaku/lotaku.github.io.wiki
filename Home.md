@@ -511,8 +511,12 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
 ```shell
 #??> 用户名 密码 正确 连接数据库 失败
 #--> host 换成127.0.0.1 或 localhost
-
 ```
+#??> 安装插件
+```shell
+chown -R www /home/wwwroot/ #之后问题解决。
+```
+* [参考](http://ituibar.com/solve-the-vps-wordpress-backend-cannot-display-install-or-replace-the-new-theme/)
 
 ###SQLAlchemy 问题集
 ```shell
