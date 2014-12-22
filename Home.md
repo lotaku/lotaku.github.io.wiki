@@ -394,7 +394,12 @@ alembic upgrade head
 * [subprocess with timeout](http://stackoverflow.com/questions/1191374/subprocess-with-timeout)
 * [Running shell command from python and capturing the output](http://stackoverflow.com/questions/4760215/running-shell-command-from-python-and-capturing-the-output)
 
-###[django python 图片 截图](articles/image_jcrop)
+### python 截图
+####[django python 图片 截图代码](articles/image_jcrop)
+####jpeg 无法截图
+* [参考1](http://peterthelion.com/posts/freetype-jpeg-zlib-and-python-imaging-library-osx-10-5.html)
+* [参考2](http://huangx.in/14/under-mac-osx-lion-pil-errors-broken-data-stream-resolution-jpeg-format-pictures-problem)
+
 
 ###[遍历所有文件夹，子文件夹，文件名，可以返回文件的绝对路径](articles/traverse_directory)
 ### 前端 CSS UI
@@ -488,27 +493,37 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
 
 
 ###Mysql 问题集
+
+####? Lost connection to MySQL server at 'reading initial communication packet', system error: 0
 ```shell
-#??> Lost connection to MySQL server at 'reading initial communication packet', system error: 0
 #--> edited the my.cnf (found at /etc/mysql/my.cnf) removing the line bind-address=127.0.0.1
-
-#??> is not allowed to connect to this MySQL server
-#-->
-    mysql -u root -p
-    Enter password: <enter password>
-    mysql>use dataentry
-    mysql>GRANT ALL ON *.* to root@'123.123.123.123' IDENTIFIED BY 'put-your-password';
-    mysql>FLUSH PRIVILEGES;
-    mysql>exit
-
-#??> No module named MySQLdb
-#--> pip install mysql-python
-
-#??> EnvironmentError: mysql_config not found
-#--> sudo apt-get install libmysqld-dev
-
-
 ```
+####? is not allowed to connect to this MySQL server
+```shell
+#-->
+mysql -u root -p
+Enter password: <enter password>
+mysql>use dataentry
+mysql>GRANT ALL ON *.* to root@'123.123.123.123' IDENTIFIED BY 'put-your-password';
+mysql>FLUSH PRIVILEGES;
+mysql>exit
+```
+####? No module named MySQLdb
+```shell
+#--> pip install mysql-python
+```
+
+####? EnvironmentError: mysql_config not found
+```
+#--> sudo apt-get install libmysqld-dev
+```
+###? 找到不到 pid文件
+```
+#--> 如果是使用lnmp安装，可以把默认的配置文件夹改名或者删除，执行下面的重启命令就可以了
+./lnmp restart
+```
+
+
 ### wordpress 问题集
 ```shell
 #??> 用户名 密码 正确 连接数据库 失败
@@ -539,6 +554,19 @@ chown -R www /home/wwwroot/ #之后问题解决。
 
 ```
 
+### Django 问题集
+* 国际化
+```python
+#settings.py
+LANGUAGE_CODE = 'zh-cn'
+#翻译从数据库里获取的值（一般是固定的几种状态值，比如 start，end）
+#新建一个html页面，专门用来添加 {% trans %}start{% endtrans %} 这类值
+#实际使用
+from django.utils.translation import ugettext as _
+name = u'start'
+trans_name = _(name)
+
+```
 
 ###Django signal
 ```python
