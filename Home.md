@@ -494,6 +494,13 @@ sudo apt-get install libxml2-dev libxslt1-dev python-dev
 
 ###Mysql 问题集
 
+####? 1130 host is not allowed to connect to this MySQL server
+```shell
+# 执行权限命令
+GRANT ALL PRIVILEGES ON *.* TO 'myuser'@'%' IDENTIFIED BY 'mypassword' WITH GRANT OPTION;
+```
+* [参考](http://till.iteye.com/blog/115659)
+
 ####? Lost connection to MySQL server at 'reading initial communication packet', system error: 0
 ```shell
 #--> edited the my.cnf (found at /etc/mysql/my.cnf) removing the line bind-address=127.0.0.1
