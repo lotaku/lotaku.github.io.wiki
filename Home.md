@@ -514,48 +514,47 @@ mysql>exit
 ```
 
 ####? EnvironmentError: mysql_config not found
-```
+```shell
 #--> sudo apt-get install libmysqld-dev
 ```
 ###? 找到不到 pid文件
-```
+```shell
 #--> 如果是使用lnmp安装，可以把默认的配置文件夹改名或者删除，执行下面的重启命令就可以了
 ./lnmp restart
 ```
 
 
 ### wordpress 问题集
+####? 用户名 密码 正确 连接数据库 失败
 ```shell
-#??> 用户名 密码 正确 连接数据库 失败
 #--> host 换成127.0.0.1 或 localhost
 ```
-#??> 安装插件
+####?> 安装插件
 ```shell
 chown -R www /home/wwwroot/ #之后问题解决。
 ```
 * [参考](http://ituibar.com/solve-the-vps-wordpress-backend-cannot-display-install-or-replace-the-new-theme/)
 
 ###SQLAlchemy 问题集
+####? sqlalchemy.exc.OperationalError: (OperationalError) (2002, "Can't connect to local MySQL server through socket '/tmp/mysql.sock' (2)") None None
 ```shell
-#??> sqlalchemy.exc.OperationalError: (OperationalError) (2002, "Can't connect to local MySQL server through socket '/tmp/mysql.sock' (2)") None None
 #--> DB_ENGINE = create_engine("mysql://username:password@localhost/dbname?charset=utf8&unix_socket=/run/mysqld/mysqld.sock", pool_size=300, max_overflow=1000,echo=True)
-
-
 ```
 
 ### linux 问题集
+####? 根据 程序名 kill 程序
 ```shell
-#??> 根据 程序名 kill 程序
 #--> kill $(ps aux | grep '[p]ython csp_build.py' | awk '{print $2}')
-#@@> [参考](http://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex)
+```
+* [参考](http://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex)
 
-#??> 显示文件的大小 human size
+####? 显示文件的大小 human size
+```shell
 #--> ls -lh
-
 ```
 
 ### Django 问题集
-* 国际化
+####? 国际化
 ```python
 #settings.py
 LANGUAGE_CODE = 'zh-cn'
@@ -624,12 +623,10 @@ Test signals
 
 ```
 
-### 正则表达式
+### 正则表达式 问题集
+####? 匹配所有中文，数字，英文字母，下划线，长度范围在0～30
 ```shell
-#匹配所有中文，数字，英文字母，下划线，长度范围在0～30
 reg = r'^[a-zA-Z0-9_\u4e00-\u9fa5]{0,30}$'
-
-
 ```
 
 ### Django 表单字段校验 form field validat
@@ -646,7 +643,6 @@ name = forms.CharField(validators=name_regex, max_length=256, error_messages=my_
                         widget=forms.TextInput(attrs={'size':'50'}))
 
 #~ end
-
 
 ```
 
