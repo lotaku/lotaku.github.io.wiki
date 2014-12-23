@@ -531,6 +531,30 @@ mysql>exit
 ```
 
 
+### python 问题集
+####? python 后台运行 daemon
+```python
+# 安装包: pip install python-daemon
+import daemon
+import time
+
+def do_something():
+    while True:
+        with open("/tmp/current_time.txt", "w") as f:
+            f.write("The time is now " + time.ctime())
+        time.sleep(5)
+
+def run():
+    with daemon.DaemonContext():
+        do_something()
+
+if __name__ == "__main__":
+    run()
+```
+* [参考](http://stackoverflow.com/questions/4637420/efficient-python-daemon)
+
+
+
 ### wordpress 问题集
 ####? 用户名 密码 正确 连接数据库 失败
 ```shell
