@@ -597,6 +597,18 @@ name = u'start'
 trans_name = _(name)
 
 ```
+####? 带网页标签，不转意的翻译
+```
+from django.utils.safestring import mark_safe
+body = mark_safe(_("""
+Hello!
+</br>
+You have requested a password reset for your HiveAll system account.
+</br>
+New password for: {username}</br></br> Password: {password}</br></br>
+""")).format(username=username, password=password)
+
+```
 
 ###Django signal
 ```python
