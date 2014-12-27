@@ -8,4 +8,10 @@
 ```python
 #查看学习create_notification
 #这是一个针对所有子对象的方法，思想
+
 ```
+
+### org 邀请用户 发送邮箱 学习：cache.set_many(mem_dict)
+### org 上传头像学习
+
+

@@ -585,6 +585,19 @@ chown -R www /home/wwwroot/ #之后问题解决。
 ```
 
 ### Django 问题集
+####? queryset的各种用法
+```python
+','.join(users.values_list('name', flat=True)
+```
+
+
+####? form表单 取得选择项
+```python
+{% for choice_value, choice_name in contact_field_form.fields.field_type.choices %}
+<option value="{{ choice_value }}">{{ choice_name }}</option>
+{% endfor %}
+```
+
 ####? 国际化
 ```python
 #settings.py
