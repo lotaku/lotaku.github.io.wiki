@@ -577,6 +577,11 @@ mysql>exit
 
 
 ### python 问题集
+####? list 转换成 tuple 元素个数可以自定义
+```
+zip(*2*[iter(x)])
+[(0, 1), (2, 3), (4, 5), (6, 7)]
+```
 ####? python 后台运行 daemon
 ```python
 # 安装包: pip install python-daemon
