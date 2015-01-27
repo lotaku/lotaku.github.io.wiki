@@ -492,6 +492,15 @@ sudo apt-get install gcc libxml2-dev libxslt1-dev python-dev
 * [参考](http://stackoverflow.com/questions/16509160/ugettext-and-ugettext-lazy-functions-not-recognized-by-makemessages-in-python-dj)
 
 
+###Centos 问题集
+####? 搜索包并下载 手动安装
+```shell
+http://pkgs.org
+```
+
+
+
+
 ###Mysql 问题集
 ####? 用户，权限相关
 ```shell
@@ -715,8 +724,28 @@ unzip file.zip //解压zip
 ```
 [参考](http://www.cnblogs.com/siylz/articles/1674984.html)
 
+### supervisor 问题集
+```
+#question: error: <class 'socket.error'>, [Errno 13] Permission denied
+#answer:
+sudo chown wwhf_fzz /tmp/supervisor.sock
 
+```
 ### Django 问题集
+####? nginx 部署
+```shell
+question: 在centos 6 安装 nginx
+#answer
+su -c 'rpm -Uhv http://nginx.org/packages/centos/6/noarch/RPMS/nginx-release-centos-6-0.el6.ngx.noarch.rpm' su -c 'yum install -y nginx'
+参考：(答案来自博文的评论)
+https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-6-with-yum
+#------------------
+http://michal.karzynski.pl/blog/2013/06/09/django-nginx-gunicorn-virtualenv-supervisor/
+
+# 建议用户组，新建用户，退出登录
+
+```
+
 ####? template: with 语法：设置变量，连接变量名
 ```shell
 {% with "page"|add:i as page %}
