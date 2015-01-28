@@ -493,14 +493,12 @@ sudo apt-get install gcc libxml2-dev libxslt1-dev python-dev
 
 
 ###Centos 问题集
-####? 搜索包并下载 手动安装
+####? 搜索包并下载 手动安装 
 ```shell
 http://pkgs.org
+#centos 源
+http://dl.iuscommunity.org/pub/ius/stable/CentOS/6/x86_64/
 ```
-
-
-
-
 ###Mysql 问题集
 ####? 用户，权限相关
 ```shell
@@ -730,6 +728,9 @@ unzip file.zip //解压zip
 #answer:
 sudo chown wwhf_fzz /tmp/supervisor.sock
 
+# 在centos 上 配置 supervisor 和 python
+https://rayed.com/wordpress/?p=1496
+
 ```
 ### Django 问题集
 ####? nginx 部署
@@ -868,3 +869,10 @@ name = forms.CharField(validators=name_regex, max_length=256, error_messages=my_
 #~ end
 
 ```
+### pip 依赖问题
+```
+# 安装 lxml
+#centos 6
+yum install libxslt-devel
+```
+
