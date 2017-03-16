@@ -1,3 +1,4 @@
+
 ## 升级 MAC 系统上的 Ruby
 
 ### 方案1
@@ -42,3 +43,4 @@ echo "2.3.1" > .ruby-version
 [Link 2](http://stackoverflow.com/questions/38194032/how-to-update-ruby-version-2-0-0-to-the-latest-version-in-mac-osx-yosemite)
 
 
+[[dsgou|gouds|dsoug]]
