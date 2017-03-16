@@ -39,4 +39,4 @@ echo "2.3.1" > .ruby-version
 [Link 1](https://gorails.com/setup/osx/10.12-sierra)  
 [Link 2](http://stackoverflow.com/questions/38194032/how-to-update-ruby-version-2-0-0-to-the-latest-version-in-mac-osx-yosemite)
 
-## tag ruby osx
+[[ruby]]
