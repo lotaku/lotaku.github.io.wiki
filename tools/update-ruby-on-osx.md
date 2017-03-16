@@ -35,7 +35,7 @@ cd ~/whatevs/projects/new_repo
 echo "2.3.1" > .ruby-version
 ```
 
-[[ruby]]
+[[prefix-attribute|tag]]
 
 ## 参考
 [Link 1](https://gorails.com/setup/osx/10.12-sierra)  
